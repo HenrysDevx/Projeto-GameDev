@@ -174,6 +174,72 @@ Kanban, com reuniões semanais e trabalho assíncrono.
 
 ---
 
+## Roadmap
+
+O que segue separa o que já está no jogo do que ainda é plano. Os números vêm
+do [`docs/01-DIAGNOSTICO.md`](docs/01-DIAGNOSTICO.md) e do que
+`tools/validar_projeto.py` mede hoje.
+
+### Já fechado
+
+O diagnóstico técnico listou problemas que a limpeza posterior resolveu:
+
+| Item | No diagnóstico | Hoje |
+| --- | --- | --- |
+| Declarações de recurso mortas | 23 | **0** |
+| Arquivos em disco sem recurso declarado | 28 | **0** |
+| Peso de `assets/` | 85 MB | **51 MB** |
+| Lógica comum às fases | repetida cena a cena | concentrada em `externalEvents/` |
+| Organização dos assets | soltos na raiz | hierarquia por cidade e minigame |
+| Portão de integridade | não existia | validador + CI a cada push |
+
+### Arte — grade de pixel art
+
+A direção definida em [`docs/01-DIAGNOSTICO.md`](docs/01-DIAGNOSTICO.md) é uma
+resolução virtual de autoria de **480×270** com tiles de **16×16**. O inventário
+em [`docs/02-CUSTO-PIXEL-ART.md`](docs/02-CUSTO-PIXEL-ART.md) mede o trabalho:
+
+- **136 arquivos (39%)** já estão na escala de pixel art
+- **162 (46%)** podem ser reduzidos com *nearest* e ajuste de paleta
+- **49 (14%)** precisam ser redesenhados — são fotografia e arte vetorial, que
+  reduzidas não viram pixel art
+
+A fonte de cada um desses 49 está em [`referencias/`](referencias/), fora do
+build, justamente para servir de base no redesenho.
+
+Depende disso: corrigir o zoom de câmera não inteiro e as instâncias em escala
+não inteira (177 estão em 1,0×1,0; o restante está espalhado em 1,51×1,5,
+0,77×1,0 e outras).
+
+### Higiene do repositório
+
+- **Zerar os 20 grupos de arquivos duplicados** byte a byte que o validador
+  ainda reporta como aviso
+- **Ligar `--estrito` na CI** depois disso, para que avisos voltem a reprovar e
+  a sujeira não cresça de novo
+- **Renomear os 81 recursos com barra invertida** herdada do Windows. Funcionam
+  como estão; renomear exige atualizar todas as referências em conjunto
+
+### Produto
+
+Previsto na proposta do projeto, **ainda não implementado**. Hoje a progressão é
+booleana por cidade, com checkpoints dentro das fases:
+
+- Sistema de pontuação
+- Troféus e conquistas
+- Comparação de desempenho entre jogadores
+- Lançamento público e ciclo de melhoria a partir do retorno dos usuários
+
+### Decisão de motor
+
+O diagnóstico avaliou portar o jogo e **decidiu manter o GDevelop**. Godot 4
+seria o melhor destino técnico, mas custaria refazer 21 cenas à mão sem
+reaproveitar nenhum evento; Phaser 3 teria caminho semi-automático para os
+`layouts/*.json`, mas a lógica — que é o trabalho real — continuaria sendo
+reescrita. Unity foi descartado como excessivo para 2D.
+
+---
+
 ## Aviso
 
 Projeto acadêmico de extensão, em desenvolvimento. O conteúdo histórico é
