@@ -1,0 +1,82 @@
+[
+	{
+		"title": "01_info",
+		"tags": "",
+		"body": "A região onde se localiza Parnaíba foi habitada por índios Tremembé e foi alvo de ação dos jesuítas a partir de 1607.",
+		"position": {
+			"x": -649,
+			"y": -189
+		},
+		"colorID": 0
+	},
+	{
+		"title": "02_info",
+		"tags": "",
+		"body": "O [b]Porto das Barcas[/b] se localiza na margem direita do [b]rio Igaraçu[/b]. O rio Igaraçu foi, a porta de entrada para o Porto das Barcas (Porto Fluvial de Parnaíba), viabilizando o transporte das riquezas do Piauí a outras regiões do país e internacionais.",
+		"position": {
+			"x": -430,
+			"y": -189
+		},
+		"colorID": 0
+	},
+	{
+		"title": "03_info",
+		"tags": "",
+		"body": "Independência do Piauí: Parnaíba foi uma das primeiras cidades piauienses a declarar apoio à independência do Brasil em 1822.",
+		"position": {
+			"x": -189,
+			"y": -191
+		},
+		"colorID": 0
+	},
+	{
+		"title": "04_info",
+		"tags": "",
+		"body": "Em 1758, Domingos Dias da Silva, um português do Rio Grande do Sul, instalou-se na região e trouxe uma grande fortuna em ouro e prata, tornando-se um poderoso comerciante e grande proprietário de terras.",
+		"position": {
+			"x": 24,
+			"y": -191
+		},
+		"colorID": 0
+	},
+	{
+		"title": "05_info",
+		"tags": "",
+		"body": "Elevação a Cidade: [b] 14 de agosto de 1844[/b], [b]Parnaíba foi elevada à categoria de cidade[/b], consolidando seu papel econômico e político no estado.",
+		"position": {
+			"x": -652,
+			"y": 17
+		},
+		"colorID": 0
+	},
+	{
+		"title": "06_info",
+		"tags": "",
+		"body": "A Lagoa do Portinho, localizada entre as cidades de Parnaíba e Luís Correia, é uma das principais atrações da região, famosa por sua beleza natural, sendo um ponto de visita para turistas que exploram o litoral piauiense.",
+		"position": {
+			"x": -421,
+			"y": 25
+		},
+		"colorID": 0
+	},
+	{
+		"title": "07_info",
+		"tags": "",
+		"body": "A [b]cidade de Luís Correi[/b]a, no Piauí, foi fundada em 1820, quando começou a ser povoada a antiga Vila da Amarração. A cidade foi emancipada em [b]26 de julho de 1938[/b].",
+		"position": {
+			"x": -196,
+			"y": 23
+		},
+		"colorID": 0
+	},
+	{
+		"title": "08_info",
+		"tags": "",
+		"body": "Parnaíba é a segunda maior e mais rica cidade do Piauí, e é conhecida como a \"[b]Capital do Delta[/b]\" por ser o portal de entrada para o Delta do Parnaíba, o único delta em mar aberto das Américas.",
+		"position": {
+			"x": 21,
+			"y": 29
+		},
+		"colorID": 0
+	}
+]

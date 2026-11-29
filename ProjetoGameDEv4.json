@@ -1,0 +1,4922 @@
+{
+  "firstLayout": "tela inicial",
+  "gdVersion": {
+    "build": 213,
+    "major": 5,
+    "minor": 4,
+    "revision": 0
+  },
+  "properties": {
+    "adaptGameResolutionAtRuntime": true,
+    "antialiasingMode": "MSAA",
+    "antialisingEnabledOnMobile": false,
+    "folderProject": true,
+    "orientation": "landscape",
+    "packageName": "com.unipGameDev.cronicasDoPiaui",
+    "pixelsRounding": true,
+    "projectUuid": "7f1cc61b-17cb-4577-bb89-38936c12cb4c",
+    "scaleMode": "nearest",
+    "sizeOnStartupMode": "adaptWidth",
+    "templateSlug": "",
+    "useExternalSourceFiles": false,
+    "version": "1.0.0",
+    "name": "Projeto GameDev",
+    "description": "",
+    "author": "",
+    "windowWidth": 1920,
+    "windowHeight": 1080,
+    "latestCompilationDirectory": "",
+    "maxFPS": 60,
+    "minFPS": 20,
+    "verticalSync": false,
+    "platformSpecificAssets": {},
+    "loadingScreen": {
+      "backgroundColor": 0,
+      "backgroundFadeInDuration": 0.2,
+      "backgroundImageResourceName": "",
+      "gdevelopLogoStyle": "light",
+      "logoAndProgressFadeInDuration": 0.2,
+      "logoAndProgressLogoFadeInDelay": 0.2,
+      "minDuration": 1.5,
+      "progressBarColor": 16777215,
+      "progressBarHeight": 20,
+      "progressBarMaxWidth": 200,
+      "progressBarMinWidth": 40,
+      "progressBarWidthPercent": 30,
+      "showGDevelopSplash": true,
+      "showProgressBar": true
+    },
+    "watermark": {
+      "placement": "bottom-left",
+      "showWatermark": true
+    },
+    "authorIds": [],
+    "authorUsernames": [],
+    "categories": [],
+    "playableDevices": [],
+    "extensionProperties": [],
+    "platforms": [
+      {
+        "name": "GDevelop JS platform"
+      }
+    ],
+    "currentPlatform": "GDevelop JS platform"
+  },
+  "resources": {
+    "resources": [
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/test3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "test2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/fontes/Roboto-Regular.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "Roboto-Regular.ttf",
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/e96b43b0ca3fd7775d75a702f44cd1b0dfd325e1db317f7cba84efdf572571fe_Roboto-Regular.ttf",
+          "name": "Roboto-Regular.ttf"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Grey Button_Hovered.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Grey Button_Hovered.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/b43e0035dca80ea2fad5c5d65de926dae0185038e5f9cb21d5f20234f30d1c76_Grey Button_Hovered.png",
+          "name": "Grey Button_Hovered.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Grey Button_Idle.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Grey Button_Idle.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/da7fc2efa0882eb5dfa0266315f2483c2f68d86a6751dc309ea9e9d0dd4759ba_Grey Button_Idle.png",
+          "name": "Grey Button_Idle.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Grey Button_Pressed.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Grey Button_Pressed.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/49c35e14af0e1f7aae407455cb944de96328955870e5f1500f63723ad879a42e_Grey Button_Pressed.png",
+          "name": "Grey Button_Pressed.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/menu/Green Button_Hovered.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Green Button_Hovered.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/bff6adc488c7379b21ceba34e9104e861791b2fbb54b4aae167fe90115b92fa3_Green Button_Hovered.png",
+          "name": "Green Button_Hovered.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/menu/Green Button_Idle.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Green Button_Idle.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/f46d20e99495562ee66ee2f26defdb0788588184bd30b1f7b951ae728ce63d2a_Green Button_Idle.png",
+          "name": "Green Button_Idle.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/menu/Green Button_Pressed.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Green Button_Pressed.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/ecb33703984d3107196efce7335025d7ec104351fe8cdeb581c73fe0b8038c34_Green Button_Pressed.png",
+          "name": "Green Button_Pressed.png"
+        }
+      },
+      {
+        "file": "assets/fontes/Poppins-Medium.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "Poppins-Medium.ttf",
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/b81b0bcafdd4279f3bf8d4d3865f51b9961292dad8b5ccbe88807c8acfb6b11d_Poppins-Medium.ttf",
+          "name": "Poppins-Medium.ttf"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/menu/Red Button_Hovered.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Red Button_Hovered.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/f1e231bf9ea89b842ac63e17cc41cab0dd3a5d88916ca3454d89872e85c239d7_Red Button_Hovered.png",
+          "name": "Red Button_Hovered.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/menu/Red Button_Idle.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Red Button_Idle.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/673facf2cabe26813a9ac066e93c005e264c6222557999e56582a0fe73216f3f_Red Button_Idle.png",
+          "name": "Red Button_Idle.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/menu/Red Button_Pressed.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Red Button_Pressed.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/e3269fc6a93f1d6083564069b4d14c7e31df6bfc96d27f82c791d2210242315a_Red Button_Pressed.png",
+          "name": "Red Button_Pressed.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Yellow Button_Hovered.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Yellow Button_Hovered.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/c1e14acb64b9963341656c997853154dc4c86cd1c46fb12bfbe012d99712ef61_Yellow Button_Hovered.png",
+          "name": "Yellow Button_Hovered.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Yellow Button_Idle.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Yellow Button_Idle.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/1cacfd123a1eb708837337c27982f6871f5127c5890dbf0775e0f411958fcbf1_Yellow Button_Idle.png",
+          "name": "Yellow Button_Idle.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Yellow Button_Pressed.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Yellow Button_Pressed.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/928c3ea4db1da835c9f8cc5b7089a47228350209d2ff489e1484c31e5ce41b3d_Yellow Button_Pressed.png",
+          "name": "Yellow Button_Pressed.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/tiled_Desert Background 2.png",
+        "kind": "image",
+        "metadata": "{\"localFilePath\":\"assets/tiled_Desert Background 2.png\",\"extension\":\".png\",\"pskl\":{}}",
+        "name": "tiled_Desert Background 2.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Generic Backgrounds/bf4724f5bc368533cc629b61c161ab24120a7212e1dde3387f5f003ce4d8eb3c_tiled_Desert Background 2.png",
+          "name": "tiled_Desert Background 2.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/menu/tiled_Empty Cloud Background.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "tiled_Empty Cloud Background.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Generic Backgrounds/1835a8e778f048485605f0cecdca221dccb5d4b05821f101c1fc05d239f422b2_tiled_Empty Cloud Background.png",
+          "name": "tiled_Empty Cloud Background.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/NewSprite.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite.png\"}",
+        "name": "NewSprite",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/fontes/VT323-Regular.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "8612da6519a39bab40fb3fb527dd7574679e45f603b2be582cf2d47a6b12b93f_VT323-Regular.ttf",
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Open Font License/8612da6519a39bab40fb3fb527dd7574679e45f603b2be582cf2d47a6b12b93f_VT323-Regular.ttf",
+          "name": "gdevelop-asset-store"
+        }
+      },
+      {
+        "file": "assets/fontes/Poppins-Medium.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "b81b0bcafdd4279f3bf8d4d3865f51b9961292dad8b5ccbe88807c8acfb6b11d_Poppins-Medium.ttf",
+        "userAdded": true,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/b81b0bcafdd4279f3bf8d4d3865f51b9961292dad8b5ccbe88807c8acfb6b11d_Poppins-Medium.ttf",
+          "name": "gdevelop-asset-store"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Yellow Button_Idle.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "1cacfd123a1eb708837337c27982f6871f5127c5890dbf0775e0f411958fcbf1_Yellow Button_Idle.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/1cacfd123a1eb708837337c27982f6871f5127c5890dbf0775e0f411958fcbf1_Yellow Button_Idle.png",
+          "name": "gdevelop-asset-store"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Yellow Button_Pressed.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "928c3ea4db1da835c9f8cc5b7089a47228350209d2ff489e1484c31e5ce41b3d_Yellow Button_Pressed.png",
+        "smoothed": false,
+        "userAdded": true,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/928c3ea4db1da835c9f8cc5b7089a47228350209d2ff489e1484c31e5ce41b3d_Yellow Button_Pressed.png",
+          "name": "gdevelop-asset-store"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Yellow Button_Hovered.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "c1e14acb64b9963341656c997853154dc4c86cd1c46fb12bfbe012d99712ef61_Yellow Button_Hovered.png",
+        "smoothed": false,
+        "userAdded": true,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/c1e14acb64b9963341656c997853154dc4c86cd1c46fb12bfbe012d99712ef61_Yellow Button_Hovered.png",
+          "name": "gdevelop-asset-store"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/menu/tiled_Background Blue Land.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "aeedf8b81f70178c65fb63e0dd2860d6fed2f6bfaf542e27101da1bd6f723ae6_tiled_Background Blue Land.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Breakable Physics/Background/aeedf8b81f70178c65fb63e0dd2860d6fed2f6bfaf542e27101da1bd6f723ae6_tiled_Background Blue Land.png",
+          "name": "gdevelop-asset-store"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Book Green_No Shadow.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Book Green_No Shadow.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/32x32 Fantasy Icons Pack v2/Icons/General Items/af53761aa2f2e3edfacfb67583c4a6e800c9c2b3e173676c39845b9ea57daf5e_Book Green_No Shadow.png",
+          "name": "Book Green_No Shadow.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Book Green_Shadow.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Book Green_Shadow.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/32x32 Fantasy Icons Pack v2/Icons/General Items/95f94563c8bc39cf8757c4db1edadc9edd4ebbe213228b95b49b0685a5dd5687_Book Green_Shadow.png",
+          "name": "Book Green_Shadow.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Green door top.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Green door top.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Abstract Platformer Pack (370 assets)/PNG/Other/042b0da6a964fe56ffb1bc22886b08aaf248b72acceb6a6b482c8efd9f504eb1_Green door top.png",
+          "name": "Green door top.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Bronze Key.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Bronze Key.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/16x16 RPG Item Pack/Items/e47402ab216b625c07c47e0ed87f7de1c4db73f858cf7c18ede201ceb23adf71_Bronze Key.png",
+          "name": "Bronze Key.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Green block.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Green block.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Abstract Platformer Pack (370 assets)/PNG/Other/68daa7cab60e87c57acba7e0dfbcb4bfed9dae100b347d341887be04fa47ab5c_Green block.png",
+          "name": "Green block.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Green block_key.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Green block_key.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Abstract Platformer Pack (370 assets)/PNG/Other/cc0717c97bb69e675b8b02aa88738645efe6598b21cba4f5cba286f24920bf3c_Green block_key.png",
+          "name": "Green block_key.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Green block_lock.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Green block_lock.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Abstract Platformer Pack (370 assets)/PNG/Other/3c39fe56c40f57f9634ba27183f7bab3cbc8d6a4ac0baf602a019c5f1f28d3a0_Green block_lock.png",
+          "name": "Green block_lock.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Green block_puzzle.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Green block_puzzle.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Abstract Platformer Pack (370 assets)/PNG/Other/b8c5501e328dd5602e9827e0cd79c931e8b2c9e1fe35b107c0d8514f797ec135_Green block_puzzle.png",
+          "name": "Green block_puzzle.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Green block2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Green block.png2",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Industrial Platformer Pack (110 assets)/PNG/Retina/df8aa9b299a66dc8a7d5fdad2201e921b89609bcf3f2934c6f48f969155bbe4d_Green block.png",
+          "name": "Green block.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/NewSprite2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite2",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/teresina pi.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "teresina pi.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/tiled_Forest Background.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "tiled_Forest Background.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Generic Backgrounds/9c836518da4f93f1a442e4beaa4023bdde907296b1a03f5562a73693fac0f778_tiled_Forest Background.png",
+          "name": "tiled_Forest Background.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/tiled_Grass and Tree Background.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "tiled_Grass and Tree Background.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Generic Backgrounds/ade0704478583ab868504aac427c5b14b4a6696a465663f1cbbac84ff266e4c1_tiled_Grass and Tree Background.png",
+          "name": "tiled_Grass and Tree Background.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/background-polo-ceramico.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/background-polo-ceramico.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/filtro-de-barro.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/filtro-de-barro.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/filtro-de-barro-2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/filtro-de-barro-2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/assets_filtro-de-barro-3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/assets_filtro-de-barro-3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/filtro-de-barro-4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/filtro-de-barro-4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/arara.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/arara.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/banco_madeira.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/banco_madeira.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/estante.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/estante.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/joaninha.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/joaninha.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/joaninha-2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/joaninha-2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/joaninha-3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/joaninha-3.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/joaninha-4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/joaninha-4.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/joaninha-5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/joaninha-5.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/joaninha-6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/joaninha-6.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/conselheiro-saraiva-escultura.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/conselheiro-saraiva-escultura.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/quadro_rios.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/quadro_rios.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/plantas_parede.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/plantas_parede.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/prato_parede.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/prato_parede.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/prato_parede-2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/prato_parede-2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/assets_prato_parede-3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/assets_prato_parede-3.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/assets_prato_parede-4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/assets_prato_parede-4.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/assets_point_click_teresina_copo_barro.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/point_click_teresina/copo_barro",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/copo_barro.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/copo_barro-2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/assets_point_click_teresina_panela-de-barro.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/point_click_teresina/panela-de-barro",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/assets_point_click_teresina_panela-de-barro-2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/point_click_teresina/panela-de-barro-2",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/assets_point_click_teresina_panela-de-barro-3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/point_click_teresina/panela-de-barro-3",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/arara2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/arara2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/tucano.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/tucano.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/assets_point_click_teresina_vaso.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/point_click_teresina/vaso",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/NewSprite3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite3.png\"}",
+        "name": "NewSprite3",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/plataforma.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/plataforma.png\"}",
+        "name": "plataforma",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/teatro 4 de setembro.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "teatro 4 de setembro.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/fontes/pixelart.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "pixelart.ttf",
+        "userAdded": true
+      },
+      {
+        "file": "assets/fontes/Kenney Pixel Square.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "1bee9bddf3765d016ea29c21d418cdb0e958d1cd9c0aaa8743f9e174cb486e71_Kenney Pixel Square.ttf",
+        "userAdded": true,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Kenney Font Pack/1bee9bddf3765d016ea29c21d418cdb0e958d1cd9c0aaa8743f9e174cb486e71_Kenney Pixel Square.ttf",
+          "name": "gdevelop-asset-store"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/ponte estaiada_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ponte estaiada_1.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/background-polo-ceramico.png",
+        "kind": "image",
+        "metadata": "{\"localFilePath\":\"assets/point_click_teresina/background-polo-ceramico.png\",\"extension\":\".png\"}",
+        "name": "assets\\point_click_teresina\\background-polo-ceramico.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_idle_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\player_1_idle_1.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_idle_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\player_1_idle_2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_idle_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\player_1_idle_3.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_idle_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\player_1_idle_4.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_idle_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\player_1_idle_5.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_idle_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\player_1_idle_6.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_idle_7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\player_1_idle_7.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_run_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\player_1_run_1.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_run_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\player_1_run_2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_run_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\player_1_run_3.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_run_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\player_1_run_4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_run_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\player_1_run_5.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_run_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\player_1_run_6.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/quiz/player_1_jump.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\player_1_jump.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/capivara_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\capivara_1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/capivara_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\capivara_2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/capivara_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\capivara_3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Idle_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Idle_1.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/e9603a49186ca546adbd22049218a8ad1904a00eb03de273e1c4603ac73954f6_Checkpoint_Flag Idle_1.png",
+          "name": "Checkpoint_Flag Idle_1.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Idle_10.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Idle_10.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/da7f14e2f61de0a31589cc01088297544eb04e0755ff073f39033b588b9c4ce7_Checkpoint_Flag Idle_10.png",
+          "name": "Checkpoint_Flag Idle_10.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Idle_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Idle_2.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/ac49399c818106490a7c7798873a869c498526bed411177a93c0b9b98eea6e8c_Checkpoint_Flag Idle_2.png",
+          "name": "Checkpoint_Flag Idle_2.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Idle_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Idle_3.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/7ee7d4dab7349c54f93a0b00e38ba3d2750a2526578ea954ee12b9b62e4f4a8d_Checkpoint_Flag Idle_3.png",
+          "name": "Checkpoint_Flag Idle_3.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Idle_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Idle_4.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/7ee7d4dab7349c54f93a0b00e38ba3d2750a2526578ea954ee12b9b62e4f4a8d_Checkpoint_Flag Idle_4.png",
+          "name": "Checkpoint_Flag Idle_4.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Idle_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Idle_5.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/7a227de1baea3b5560bc92293742f97589895698913710ab9bd96ccda295a8b6_Checkpoint_Flag Idle_5.png",
+          "name": "Checkpoint_Flag Idle_5.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Idle_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Idle_6.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/7a227de1baea3b5560bc92293742f97589895698913710ab9bd96ccda295a8b6_Checkpoint_Flag Idle_6.png",
+          "name": "Checkpoint_Flag Idle_6.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Idle_7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Idle_7.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/b47cdb8cadece4bb70574fedc267f2956b9742e43cefa54d6ba68e4ea5721ebe_Checkpoint_Flag Idle_7.png",
+          "name": "Checkpoint_Flag Idle_7.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Idle_8.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Idle_8.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/b47cdb8cadece4bb70574fedc267f2956b9742e43cefa54d6ba68e4ea5721ebe_Checkpoint_Flag Idle_8.png",
+          "name": "Checkpoint_Flag Idle_8.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Idle_9.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Idle_9.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/da7f14e2f61de0a31589cc01088297544eb04e0755ff073f39033b588b9c4ce7_Checkpoint_Flag Idle_9.png",
+          "name": "Checkpoint_Flag Idle_9.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_1.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/c0850ce27c762a34cee3f329cac9c253b42fed395a352fe9be2f31fc28b7d25b_Checkpoint_Flag Out_1.png",
+          "name": "Checkpoint_Flag Out_1.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_10.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_10.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/c0850ce27c762a34cee3f329cac9c253b42fed395a352fe9be2f31fc28b7d25b_Checkpoint_Flag Out_10.png",
+          "name": "Checkpoint_Flag Out_10.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_11.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_11.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/e34199760b2901778a270df8daeb245ad2f40d380c5b708e0c7abc2114f1dafe_Checkpoint_Flag Out_11.png",
+          "name": "Checkpoint_Flag Out_11.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_12.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_12.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/e34199760b2901778a270df8daeb245ad2f40d380c5b708e0c7abc2114f1dafe_Checkpoint_Flag Out_12.png",
+          "name": "Checkpoint_Flag Out_12.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_13.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_13.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/15dba1449262cffa514d1f26e1ca199e69c6da4636e27865899b77d917312b2f_Checkpoint_Flag Out_13.png",
+          "name": "Checkpoint_Flag Out_13.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_14.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_14.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/15dba1449262cffa514d1f26e1ca199e69c6da4636e27865899b77d917312b2f_Checkpoint_Flag Out_14.png",
+          "name": "Checkpoint_Flag Out_14.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_15.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_15.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/e45a5553098dbfee398f70f9ef822490476651ecc2c8f56af3de1fd57ac5fdce_Checkpoint_Flag Out_15.png",
+          "name": "Checkpoint_Flag Out_15.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_16.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_16.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/e45a5553098dbfee398f70f9ef822490476651ecc2c8f56af3de1fd57ac5fdce_Checkpoint_Flag Out_16.png",
+          "name": "Checkpoint_Flag Out_16.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_17.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_17.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/181e101a1926dfd7367c14dbd923fd0706b0b55e9fb6a8f947846592340eb488_Checkpoint_Flag Out_17.png",
+          "name": "Checkpoint_Flag Out_17.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_18.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_18.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/181e101a1926dfd7367c14dbd923fd0706b0b55e9fb6a8f947846592340eb488_Checkpoint_Flag Out_18.png",
+          "name": "Checkpoint_Flag Out_18.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_19.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_19.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/cf7d69c7fe9070d9eb3b61c89384a42a470091be187192d5352ce9ed3f5fde03_Checkpoint_Flag Out_19.png",
+          "name": "Checkpoint_Flag Out_19.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_2.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/302ef991c429d82eafa051d6d62cd20009e9daf9390ea9fc9003fa2e24225149_Checkpoint_Flag Out_2.png",
+          "name": "Checkpoint_Flag Out_2.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_20.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_20.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/cf7d69c7fe9070d9eb3b61c89384a42a470091be187192d5352ce9ed3f5fde03_Checkpoint_Flag Out_20.png",
+          "name": "Checkpoint_Flag Out_20.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_21.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_21.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/55297964644d08bbc87e319d32592e5a04c4a6a541e1ae5fe68e40b04579a7b4_Checkpoint_Flag Out_21.png",
+          "name": "Checkpoint_Flag Out_21.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_22.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_22.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/55297964644d08bbc87e319d32592e5a04c4a6a541e1ae5fe68e40b04579a7b4_Checkpoint_Flag Out_22.png",
+          "name": "Checkpoint_Flag Out_22.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_23.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_23.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/a0605a20dd75d914b5920dd382fd514e95221e84b8bbb1f33ecd296bf8233bcf_Checkpoint_Flag Out_23.png",
+          "name": "Checkpoint_Flag Out_23.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_24.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_24.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/a0605a20dd75d914b5920dd382fd514e95221e84b8bbb1f33ecd296bf8233bcf_Checkpoint_Flag Out_24.png",
+          "name": "Checkpoint_Flag Out_24.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_25.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_25.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/e899447558fdf60dee9fc709f95b963a447f51ece64375d0e97803ec5c3b1c82_Checkpoint_Flag Out_25.png",
+          "name": "Checkpoint_Flag Out_25.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_26.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_26.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/e899447558fdf60dee9fc709f95b963a447f51ece64375d0e97803ec5c3b1c82_Checkpoint_Flag Out_26.png",
+          "name": "Checkpoint_Flag Out_26.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_3.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/302ef991c429d82eafa051d6d62cd20009e9daf9390ea9fc9003fa2e24225149_Checkpoint_Flag Out_3.png",
+          "name": "Checkpoint_Flag Out_3.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_4.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/302ef991c429d82eafa051d6d62cd20009e9daf9390ea9fc9003fa2e24225149_Checkpoint_Flag Out_4.png",
+          "name": "Checkpoint_Flag Out_4.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_5.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/c0850ce27c762a34cee3f329cac9c253b42fed395a352fe9be2f31fc28b7d25b_Checkpoint_Flag Out_5.png",
+          "name": "Checkpoint_Flag Out_5.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_6.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/2e88e1202d60f8f535a27221be5afdd993d4189e399a2fec798f9033a5bf6de8_Checkpoint_Flag Out_6.png",
+          "name": "Checkpoint_Flag Out_6.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_7.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/2e88e1202d60f8f535a27221be5afdd993d4189e399a2fec798f9033a5bf6de8_Checkpoint_Flag Out_7.png",
+          "name": "Checkpoint_Flag Out_7.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_No Flag.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_8.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/4bc4bb15d64f71d991a50ff1d55b337c9d73312b7f5348c94d67ba4b876e40c5_Checkpoint_Flag Out_8.png",
+          "name": "Checkpoint_Flag Out_8.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_Flag Out_9.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_Flag Out_9.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/c0850ce27c762a34cee3f329cac9c253b42fed395a352fe9be2f31fc28b7d25b_Checkpoint_Flag Out_9.png",
+          "name": "Checkpoint_Flag Out_9.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checkpoint_No Flag.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Checkpoint_No Flag.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/4bc4bb15d64f71d991a50ff1d55b337c9d73312b7f5348c94d67ba4b876e40c5_Checkpoint_No Flag.png",
+          "name": "Checkpoint_No Flag.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/plataforma3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/plataforma3.png\"}",
+        "name": "plataforma3",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/tiled_Tileset Piece 3.png3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{},\"localFilePath\":\"assets/tiled_Tileset Piece 3.png3.png\"}",
+        "name": "tiled_Tileset Piece 3.png3",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Tileset Piece2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Tileset Piece 1",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Tileset Piece5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Tileset Piece5.png\"}",
+        "name": "Tileset Piece 4",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Tileset Piece6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Tileset Piece 5",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Tileset Piece37.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Tileset Piece 36",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Tileset Piece38.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Tileset Piece 37",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Tileset Piece7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Tileset Piece5",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/cabeca_cuia_poty2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "cabeca_cuia_poty2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/dialogue_box.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\dialogue_box.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/assets_dialogue_box.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets\\dialogue_box",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "disablePreload": false,
+        "file": "assets/teresina/Informações Teresina.json",
+        "kind": "json",
+        "metadata": "{\"extension\":\".json\",\"localFilePath\":\"assets/Informações Teresina.json\"}",
+        "name": "Informações Teresina",
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/NewSprite4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite4",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/quiz/fundo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\fundo.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/quiz/Pergunta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\Pergunta.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/quiz/respostas.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\respostas.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/fontes/Minecraft.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "Minecraft.ttf",
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/dialogue_box.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/dialogue_box.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/check.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/check.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_point_click/sapo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/point_click_teresina/sapo.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/fontes/Kenney Rocket.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "a7525df1cce09eecd517873e6ebe7294b7789f189d624770913570e40b1c6c92_Kenney Rocket.ttf",
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Kenney Font Pack/a7525df1cce09eecd517873e6ebe7294b7789f189d624770913570e40b1c6c92_Kenney Rocket.ttf",
+          "name": "gdevelop-asset-store"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/balao_text.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "balao_text.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/srn/safeimagekit-pixel-art.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "safeimagekit-pixel-art.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/mapa/ponteiro_localizacao.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ponteiro_localizacao.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/box_item_coletado.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "box_item_coletado.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/box_item_coletar_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\box_item_coletar_1.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/box_item_coletar_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\box_item_coletar_2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/box_item_coletar_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\box_item_coletar_3.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/box_item_coletar_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\box_item_coletar_4.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/box_item_coletar_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\box_item_coletar_5.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/box_item_coletar_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\box_item_coletar_6.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/NewSprite3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite8",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Paróquia Nossa Senhora do Amparo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Paróquia Nossa Senhora do Amparo.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/NewSprite9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite9.png\"}",
+        "name": "NewSprite9",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/quiz/icon_quiz_next_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icon_quiz_next_1.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/quiz/icon_quiz_next_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icon_quiz_next_2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/quiz/icon_quiz_next_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icon_quiz_next_3.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/quiz/icon_quiz_next_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icon_quiz_next_4.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/quiz/icon_quiz_fim_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icon_quiz_fim_1.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/quiz/icon_quiz_fim_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "icon_quiz_fim_2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/cloud 7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "cloud 7.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Generic Backgrounds/Background Objects/Retina/fda55a57b0d01e7a8dfb482c53fcf1310b3051ecc884f30d5dd6b0d586e261cf_cloud 7.png",
+          "name": "cloud 7.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/cloud 8.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "cloud 8.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Generic Backgrounds/Background Objects/Retina/8a35cd09be4dfc4399dc4fa080027afa87e160ef4d8f4928ee8609b53c3e2c4e_cloud 8.png",
+          "name": "cloud 8.png"
+        }
+      },
+      {
+        "disablePreload": false,
+        "file": "assets/oeiras/Oeiras_01.json",
+        "kind": "json",
+        "metadata": "{\"extension\":\".json\",\"localFilePath\":\"assets/Oeiras_01.json\"}",
+        "name": "Oeiras_01",
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_idle_7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/player_1_idle_7.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_idle_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/player_1_idle_6.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_idle_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/player_1_idle_5.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_idle_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/player_1_idle_4.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_idle_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/player_1_idle_3.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_idle_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/player_1_idle_2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_idle_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/player_1_idle_1.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_run_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/player_1_run_6.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_run_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/player_1_run_5.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_run_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/player_1_run_4.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_run_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/player_1_run_3.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_run_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/player_1_run_2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/player_1_run_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/player_1_run_1.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_escavacao/detector_desligado.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/minigame_escavacao/detector_desligado.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_escavacao/detector_ligado.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/minigame_escavacao/detector_ligado.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/mapa/mapa_piaui_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mapa_piaui_01.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/mapa/mapa_piaui_teresina.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mapa_piaui_teresina.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/mapa/mapa_piaui_teresina_oeiras.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mapa_piaui_teresina_oeiras.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/mapa/mapa_piaui_teresina_oeiras_parnaiba.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mapa_piaui_teresina_oeiras_parnaiba.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/mapa/mapa_piaui_teresina_oeiras_parnaiba_CPMaior.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mapa_piaui_teresina_oeiras_parnaiba_CPMaior.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/mapa/mapa_piaui_teresina_oeiras_parnaiba_CPMaior_SRN.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mapa_piaui_teresina_oeiras_parnaiba_CPMaior_SRN.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/mapa/brasil_pixel_art_qual.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "brasil_pixel_art_qual.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sons/Terra do Sol_tema.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets\\sons\\Terra do Sol_tema.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sons/caiu.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets\\sons\\caiu.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sons/checkpoint.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets\\sons\\checkpoint.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sons/level_concluido.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets\\sons\\level_concluido.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sons/coletar_caixa.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets\\sons\\coletar_caixa.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sons/click.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets\\sons\\click.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sons/level_concluido_2.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets\\sons\\level_concluido_2.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sons/point_click_tema.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets\\sons\\point_click_tema.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sons/quiz_tema.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets\\sons\\quiz_tema.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sons/acertou.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets\\sons\\acertou.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sons/caiu.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets\\sons\\erro.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/parnaiba/torre_eolica_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\parnaiba\\torre_eolica_1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/parnaiba/torre_eolica_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\parnaiba\\torre_eolica_2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/parnaiba/torre_eolica_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\parnaiba\\torre_eolica_3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_escavacao/Sprite_Caveira.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/minigame_escavacao/Sprite_Caveira.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_escavacao/Sprite_Pedra.png",
+        "kind": "image",
+        "metadata": "{\"localFilePath\":\"assets/minigame_escavacao/Sprite_Pedra.png\",\"extension\":\".png\"}",
+        "name": "assets/minigame_escavacao/Sprite_Pedra.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_escavacao/Sprite_Pedra2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/minigame_escavacao/Sprite_Pedra2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "disablePreload": false,
+        "file": "assets/minigame_escavacao/informacoes_artefatos.json",
+        "kind": "json",
+        "metadata": "{\"extension\":\".json\",\"localFilePath\":\"assets/informacoes_artefatos.json\"}",
+        "name": "informacoes_artefatos",
+        "userAdded": true
+      },
+      {
+        "disablePreload": false,
+        "file": "assets/campo_maior/Campo_Maior 01.json",
+        "kind": "json",
+        "metadata": "{\"extension\":\".json\",\"localFilePath\":\"assets/Campo_Maior 01.json\"}",
+        "name": "Campo_Maior 01",
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/banco_madeira.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "banco_madeira2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/oeiras/casa_12_janelas.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "casa_12_janelas2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/oeiras/catedral_oeiras.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "catedral_oeiras2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/oeiras/igreja_oeiras.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "igreja_oeiras2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/oeiras/postes_com_fio.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "postes_com_fio2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/oeiras/TEATRO_OEIRAS.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "TEATRO_OEIRAS2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_escavacao/assets_minigame_escavacao_caverna.png2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "assets/minigame_escavacao/caverna.png2",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sons/beep.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/minigame_escavacao/beep.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/NewSprite3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite10",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/parnaiba/parnaiba_Porto_das_barcas.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\parnaiba\\parnaiba_Porto_das_barcas.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/parnaiba/parnaiba_federacao.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\parnaiba\\parnaiba_federacao.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/parnaiba/parnaiba_monumento_independencia.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\parnaiba\\parnaiba_monumento_independencia.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/parnaiba/parnaiba_igreja_catedral.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\parnaiba\\parnaiba_igreja_catedral.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/parnaiba/luis_correia_praia.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\parnaiba\\luis_correia_praia.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/parnaiba/parnaiba_mureta.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\parnaiba\\parnaiba_mureta.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/parnaiba/water cave bright desat surface.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "water cave bright desat surface.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/RC Art - Water Aqua System/BG Water/0ddf2187a3a7b646517502da5b35d53aeac38db2f1aa7f05d007047a9d65b666_water cave bright desat surface.png",
+          "name": "water cave bright desat surface.png"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/parnaiba/tiled_Tileset Piece 3.png4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "tiled_Tileset Piece 3.png4",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/parnaiba/placa bem vindo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\parnaiba\\placa bem vindo.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/parnaiba/NewSprite11.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite11",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/parnaiba/NewSprite12.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite12",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "disablePreload": false,
+        "file": "assets/parnaiba/Informações Parnaiba.json",
+        "kind": "json",
+        "metadata": "{\"extension\":\".json\",\"localFilePath\":\"assets/Informações Parnaiba.json\"}",
+        "name": "Informações Parnaiba",
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_escavacao/assets_minigame_escavacao_Sprite_Pedra.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/minigame_escavacao/Sprite_Pedra",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_escavacao/pegada_fossilizada.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/minigame_escavacao/pegada_fossilizada.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_escavacao/femur_megafauna.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/minigame_escavacao/femur_megafauna.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_escavacao/Sprite_PeixeFossil.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/minigame_escavacao/Sprite_PeixeFossil.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_escavacao/lamina_silex.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/minigame_escavacao/lamina_silex.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_escavacao/Sprite_PlantaFossil.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/minigame_escavacao/Sprite_PlantaFossil.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_escavacao/colar_de_ossos.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/minigame_escavacao/colar_de_ossos.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_escavacao/Pintura_Rupestre.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/minigame_escavacao/Pintura_Rupestre.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_escavacao/pintura_rupestre_capivara.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/minigame_escavacao/pintura_rupestre_capivara.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_escavacao/pintura_rupestre_4capvaras.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/minigame_escavacao/pintura_rupestre_4capvaras.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_escavacao/Sprite_Pedra.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/minigame_escavacao/Sprite_Pedra2",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/Red bar.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "96409107ae77918bbcde7a715c09e12b1b6c8ef16524b06b0d162955f1bd1a27_Red bar.png",
+        "smoothed": false,
+        "userAdded": true,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Interface/PX UI Basic/96409107ae77918bbcde7a715c09e12b1b6c8ef16524b06b0d162955f1bd1a27_Red bar.png",
+          "name": "gdevelop-asset-store"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/NewSprite15.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite16",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/NewSprite17.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite17",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/NewSprite18.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite18",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/NewSprite19.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite19",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/6853e3917e41f8d709a4aa4239ee8f6d68f45b9901b90939ff2c190095cf35bb_Stone_Shadow.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "6853e3917e41f8d709a4aa4239ee8f6d68f45b9901b90939ff2c190095cf35bb_Stone_Shadow",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/sprite_0.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "6853e3917e41f8d709a4aa4239ee8f6d68f45b9901b90939ff2c190095cf35bb_Stone_Shadow2",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/srn/Pedra furada sem fundo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Pedra furada sem fundo.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "disablePreload": false,
+        "file": "assets/srn/São Raimundo Nonato 01.json",
+        "kind": "json",
+        "metadata": "{\"extension\":\".json\",\"localFilePath\":\"assets/São Raimundo Nonato 01.json\"}",
+        "name": "São Raimundo Nonato 01",
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/Checked.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Checked",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/comum/test3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "test4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/mapa/NewSprite22.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite22.png\"}",
+        "name": "NewSprite22",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/pre_select/teresina_plataforma_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "teresina_plataforma_2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/pre_select/teresina_plataforma_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "teresina_plataforma_1.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/pre_select/teresina_minigame_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "teresina_minigame_1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/pre_select/teresina_minigame_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "teresina_minigame_2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/pre_select/quiz_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "quiz_1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/pre_select/quiz_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "quiz_2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/pre_select/parnaiba_plataforma_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "parnaiba_plataforma_1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/pre_select/parnaiba_plataforma_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "parnaiba_plataforma_2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/pre_select/parnaiba_minigame_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "parnaiba_minigame_1.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/pre_select/parnaiba_minigame_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "parnaiba_minigame_2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/pre_select/srn_minigame_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "srn_minigame_1.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/pre_select/srn_minigame_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "srn_minigame_2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/pre_select/oeiras_plataforma_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "oeiras_plataforma_1.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/pre_select/oeiras_plataforma_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "oeiras_plataforma_2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/pre_select/srn_plataforma_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "srn_plataforma_1.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/pre_select/srn_plataforma_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "srn_plataforma_2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/bote_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "bote_01.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/bote_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "bote_02.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/bote_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "bote_03.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/bote_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "bote_04.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/bote_05.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "bote_05.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/campo_maior/catedral_cmaoir.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "catedral_cmaoir.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/campo_maior/monumento_soldados.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "monumento_soldados.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/campo_maior/batalha_jenipapo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "batalha_jenipapo.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/parnaiba/tiled_Desert_praia_inicio.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "tiled_Desert_praia_inicio.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/Letter Key_P.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "0f138438828f2bcc4d07aaa295be556f0c77bf310237b36bdd504e9ad2993fa9_Letter Key_P.png",
+        "smoothed": false,
+        "userAdded": true,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Xelu Free Controller and Key Prompts/Keyboard/Light/0f138438828f2bcc4d07aaa295be556f0c77bf310237b36bdd504e9ad2993fa9_Letter Key_P.png",
+          "name": "gdevelop-asset-store"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/Letter Key_A.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "9be41b7872c4231de3bfc4b2d91937448974b5928fce9e4b8226549e03581cc6_Letter Key_A.png",
+        "smoothed": false,
+        "userAdded": true,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Xelu Free Controller and Key Prompts/Keyboard/Light/9be41b7872c4231de3bfc4b2d91937448974b5928fce9e4b8226549e03581cc6_Letter Key_A.png",
+          "name": "gdevelop-asset-store"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/Letter Key_R.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "816089540d0ff018cd953418b0716a70d06c90adf924f6317c0fe9f7e36881ad_Letter Key_R.png",
+        "smoothed": false,
+        "userAdded": true,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Xelu Free Controller and Key Prompts/Keyboard/Light/816089540d0ff018cd953418b0716a70d06c90adf924f6317c0fe9f7e36881ad_Letter Key_R.png",
+          "name": "gdevelop-asset-store"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/Letter Key_N.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "69d46f4b8544d2d3693f02bd534ef62c4f842ae911df33e5dd23f640efbedf04_Letter Key_N.png",
+        "smoothed": false,
+        "userAdded": true,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Xelu Free Controller and Key Prompts/Keyboard/Light/69d46f4b8544d2d3693f02bd534ef62c4f842ae911df33e5dd23f640efbedf04_Letter Key_N.png",
+          "name": "gdevelop-asset-store"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/Letter Key_I.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "7980f0bea922d2ab69a1cb00101bb8dce2fd0fd5205a63447888cde4e5eda46c_Letter Key_I.png",
+        "smoothed": false,
+        "userAdded": true,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Xelu Free Controller and Key Prompts/Keyboard/Light/7980f0bea922d2ab69a1cb00101bb8dce2fd0fd5205a63447888cde4e5eda46c_Letter Key_I.png",
+          "name": "gdevelop-asset-store"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/Letter Key_B.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "10ad9fd0d421f71cd167ec71b772da2bd89bff9091866dacafd62ce30bde365a_Letter Key_B.png",
+        "smoothed": false,
+        "userAdded": true,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Xelu Free Controller and Key Prompts/Keyboard/Light/10ad9fd0d421f71cd167ec71b772da2bd89bff9091866dacafd62ce30bde365a_Letter Key_B.png",
+          "name": "gdevelop-asset-store"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/b66adcc069ab56c11d8595435d6fcf53f7e2e6a901596ebbf482d1287a1d327a_Green Bottle.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "b66adcc069ab56c11d8595435d6fcf53f7e2e6a901596ebbf482d1287a1d327a_Green Bottle",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/objeto_coletavel_parado.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "objeto_coletavel_parado",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/Square White Slider Fill Bar.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "47bc684198cd25b3ec74b0e72c2e2c7abb1b6736bd9f4b78a943c663e83118bf_Square White Slider Fill Bar.png",
+        "smoothed": false,
+        "userAdded": true,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Settings UI/Slider/pixel art/47bc684198cd25b3ec74b0e72c2e2c7abb1b6736bd9f4b78a943c663e83118bf_Square White Slider Fill Bar.png",
+          "name": "gdevelop-asset-store"
+        }
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/0869066b71bd88a304aefc9397589d6fc697854dd0656a339d21c71f64d39850_Branch.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "0869066b71bd88a304aefc9397589d6fc697854dd0656a339d21c71f64d39850_Branch",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/assets_minigame_navegacao_canoaplayer.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets\\minigame_navegacao\\canoaplayer",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/assets_minigame_navegacao_pixel-heart.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets\\minigame_navegacao\\pixel-heart",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/assets_minigame_navegacao_pixel-heart2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/assets_minigame_navegacao_pixel-heart2.png\"}",
+        "name": "assets\\minigame_navegacao\\pixel-heart2",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/assets_minigame_navegacao_pixel-heart-1.png.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\minigame_navegacao\\assets_minigame_navegacao_pixel-heart-1.png.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/assets_minigame_navegacao_tronco_arvore.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets\\minigame_navegacao\\tronco_arvore",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/parnaiba/tiled_Desert_praia.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "tiled_Desert_praia.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sons/game piaui.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets\\sons\\game piaui.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sons/Navegando no Mar.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets\\sons\\Navegando no Mar.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/srn/Museu do homem americano .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\SRN\\Museu do homem americano .png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/srn/mountain.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\SRN\\mountain.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/srn/arvores_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\SRN\\arvores\\arvores_1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/srn/arvores_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\SRN\\arvores\\arvores_2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/srn/arvores_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\SRN\\arvores\\arvores_3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/srn/arvores_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\SRN\\arvores\\arvores_5.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/srn/arvores_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\SRN\\arvores\\arvores_6.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/srn/arvores_13.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\SRN\\arvores\\arvores_13.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/srn/arvores_15.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\SRN\\arvores\\arvores_15.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/srn/arvores_14.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\SRN\\arvores\\arvores_14.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/srn/pedras_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\SRN\\pedras_2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/srn/pedras_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\SRN\\pedras_3.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/srn/pedras_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\SRN\\pedras_4.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/srn/pedras_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\SRN\\pedras_6.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/srn/Igreja SRN .png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\SRN\\Igreja SRN .png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/pre_select/campo_maior_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\campo_maior_1.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/pre_select/campo_maior_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\campo_maior_2.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/correnteza.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\minigame_navegacao\\correnteza.png",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/assets_minigame_navegacao_pedra.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets\\minigame_navegacao\\pedra",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/assets_minigame_navegacao_canoaplayer10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets\\minigame_navegacao\\canoaplayer10",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/6853e3917e41f8d709a4aa4239ee8f6d68f45b9901b90939ff2c190095cf35bb_Stone_Shadow8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "6853e3917e41f8d709a4aa4239ee8f6d68f45b9901b90939ff2c190095cf35bb_Stone_Shadow8",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/assets_minigame_navegacao_pedra6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets\\minigame_navegacao\\pedra6",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/assets_minigame_navegacao_tronco_arvore4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets\\minigame_navegacao\\tronco_arvore4",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/assets_minigame_navegacao_pedra8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets\\minigame_navegacao\\pedra8",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/0869066b71bd88a304aefc9397589d6fc697854dd0656a339d21c71f64d39850_Branch4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "0869066b71bd88a304aefc9397589d6fc697854dd0656a339d21c71f64d39850_Branch4",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_escavacao/assets_minigame_escavacao_balao_texto.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "assets/minigame_escavacao/balao_texto",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/b66adcc069ab56c11d8595435d6fcf53f7e2e6a901596ebbf482d1287a1d327a_Green Bottle19.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "b66adcc069ab56c11d8595435d6fcf53f7e2e6a901596ebbf482d1287a1d327a_Green Bottle19",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/b66adcc069ab56c11d8595435d6fcf53f7e2e6a901596ebbf482d1287a1d327a_Green Bottle20.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "b66adcc069ab56c11d8595435d6fcf53f7e2e6a901596ebbf482d1287a1d327a_Green Bottle20",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/b66adcc069ab56c11d8595435d6fcf53f7e2e6a901596ebbf482d1287a1d327a_Green Bottle21.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "b66adcc069ab56c11d8595435d6fcf53f7e2e6a901596ebbf482d1287a1d327a_Green Bottle21",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/b66adcc069ab56c11d8595435d6fcf53f7e2e6a901596ebbf482d1287a1d327a_Green Bottle22.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "b66adcc069ab56c11d8595435d6fcf53f7e2e6a901596ebbf482d1287a1d327a_Green Bottle22",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/minigame_navegacao/objeto_coletavel_parado4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "objeto_coletavel_parado4",
+        "smoothed": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sons/jump_som.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets\\sons\\jump_som.mp3",
+        "preloadAsMusic": true,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/comum/preto.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/comum/preto.png",
+        "smoothed": false,
+        "userAdded": true
+      }
+    ],
+    "resourceFolders": []
+  },
+  "objects": [
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "caixa_informações_1",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "folded": true,
+          "name": "caixa_numero",
+          "type": "number",
+          "value": 1
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "on",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\box_item_coletar_1.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 11,
+                        "y": 9
+                      },
+                      {
+                        "x": 131,
+                        "y": 9
+                      },
+                      {
+                        "x": 131,
+                        "y": 124
+                      },
+                      {
+                        "x": 11,
+                        "y": 124
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\box_item_coletar_2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 11,
+                        "y": 9
+                      },
+                      {
+                        "x": 131,
+                        "y": 9
+                      },
+                      {
+                        "x": 131,
+                        "y": 124
+                      },
+                      {
+                        "x": 11,
+                        "y": 124
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\box_item_coletar_3.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 11,
+                        "y": 9
+                      },
+                      {
+                        "x": 131,
+                        "y": 9
+                      },
+                      {
+                        "x": 131,
+                        "y": 124
+                      },
+                      {
+                        "x": 11,
+                        "y": 124
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\box_item_coletar_4.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 11,
+                        "y": 9
+                      },
+                      {
+                        "x": 131,
+                        "y": 9
+                      },
+                      {
+                        "x": 131,
+                        "y": 124
+                      },
+                      {
+                        "x": 11,
+                        "y": 124
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\box_item_coletar_5.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 11,
+                        "y": 9
+                      },
+                      {
+                        "x": 131,
+                        "y": 9
+                      },
+                      {
+                        "x": 131,
+                        "y": 124
+                      },
+                      {
+                        "x": 11,
+                        "y": 124
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\box_item_coletar_6.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 11,
+                        "y": 9
+                      },
+                      {
+                        "x": 131,
+                        "y": 9
+                      },
+                      {
+                        "x": 131,
+                        "y": 124
+                      },
+                      {
+                        "x": 11,
+                        "y": 124
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "off",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "box_item_coletado.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 11,
+                        "y": 9
+                      },
+                      {
+                        "x": 131,
+                        "y": 9
+                      },
+                      {
+                        "x": 131,
+                        "y": 124
+                      },
+                      {
+                        "x": 11,
+                        "y": 124
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "dialogo_box",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "assets\\dialogue_box",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\dialogue_box.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 1775,
+                        "y": 0
+                      },
+                      {
+                        "x": 1775,
+                        "y": 345
+                      },
+                      {
+                        "x": 0,
+                        "y": 345
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetStoreId": "90cac64ec9901c742b38aea323e8c52dc954197bfb5511ef86067aa187ac06c4",
+      "height": 1024,
+      "name": "ForestBackground",
+      "texture": "tiled_Forest Background.png",
+      "type": "TiledSpriteObject::TiledSprite",
+      "width": 1024,
+      "variables": [],
+      "effects": [
+        {
+          "effectType": "Pixelate",
+          "name": "Effect",
+          "doubleParameters": {
+            "size": 6
+          },
+          "stringParameters": {},
+          "booleanParameters": {}
+        }
+      ],
+      "behaviors": []
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "balao_texto",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "balao_text.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 7,
+                        "y": 7
+                      },
+                      {
+                        "x": 821,
+                        "y": 7
+                      },
+                      {
+                        "x": 821,
+                        "y": 345
+                      },
+                      {
+                        "x": 7,
+                        "y": 345
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "player",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "folded": true,
+          "name": "pedidoDePulo",
+          "type": "boolean",
+          "value": false
+        }
+      ],
+      "effects": [],
+      "behaviors": [
+        {
+          "name": "AdvancedJump",
+          "type": "AdvancedJump::AdvancedJump",
+          "PlatformerBehavior": "PlatformerObject",
+          "CoyoteTimeFrameDuration": 0.25,
+          "CanCoyoteJump": false,
+          "WasInTheAir": false,
+          "AirJumpCountMaximum": 1,
+          "AreFloorJumpCountedAsAirJump": true,
+          "AirJumpCount": 0,
+          "WasJumpKeyReleased": false
+        },
+        {
+          "name": "PlatformerObject",
+          "type": "PlatformBehavior::PlatformerObjectBehavior",
+          "ignoreDefaultControls": false,
+          "acceleration": 1500,
+          "canGoDownFromJumpthru": true,
+          "canGrabPlatforms": false,
+          "canGrabWithoutMoving": true,
+          "deceleration": 1500,
+          "gravity": 1000,
+          "jumpSpeed": 600,
+          "jumpSustainTime": 0.2,
+          "ladderClimbingSpeed": 150,
+          "maxFallingSpeed": 700,
+          "maxSpeed": 250,
+          "slopeMaxAngle": 60,
+          "useLegacyTrajectory": false,
+          "xGrabTolerance": 10,
+          "yGrabOffset": 0
+        },
+        {
+          "name": "SmoothCamera",
+          "type": "SmoothCamera::SmoothCamera",
+          "LeftwardSpeed": 0.9,
+          "RightwardSpeed": 0.9,
+          "UpwardSpeed": 0.9,
+          "DownwardSpeed": 0.9,
+          "FollowOnX": true,
+          "FollowOnY": true,
+          "FollowFreeAreaLeft": 0,
+          "FollowFreeAreaRight": 0,
+          "FollowFreeAreaTop": 0,
+          "FollowFreeAreaBottom": 0,
+          "CameraOffsetX": 0,
+          "CameraOffsetY": 0,
+          "CameraDelay": 0,
+          "ForecastTime": 0,
+          "ForecastHistoryDuration": 0,
+          "LogLeftwardSpeed": 2.0247e-320,
+          "LogRightwardSpeed": 2.0247e-320,
+          "LogDownwardSpeed": 2.0247e-320,
+          "LogUpwardSpeed": 2.0247e-320,
+          "DelayedCenterX": 2.0247e-320,
+          "DelayedCenterY": 2.0247e-320,
+          "ForecastHistoryMeanX": 2.0247e-320,
+          "ForecastHistoryMeanY": 2.0247e-320,
+          "ForecastHistoryVarianceX": 2.0247e-320,
+          "ForecastHistoryCovariance": 2.0247e-320,
+          "ForecastHistoryLinearA": 2.0247e-320,
+          "ForecastHistoryLinearB": 2.0247e-320,
+          "ForecastedX": 2.0247e-320,
+          "ForecastedY": 2.0247e-320,
+          "ProjectedNewestX": 2.0247e-320,
+          "ProjectedNewestY": 2.0247e-320,
+          "ProjectedOldestX": 2.0247e-320,
+          "ProjectedOldestY": 2.0247e-320,
+          "ForecastHistoryVarianceY": 2.0247e-320,
+          "Index": 2.0247e-320,
+          "CameraDelayCatchUpSpeed": 0,
+          "CameraExtraDelay": 2.0247e-320,
+          "WaitingSpeedXMax": 2.0247e-320,
+          "WaitingSpeedYMax": 2.0247e-320,
+          "WaitingEnd": 2.0247e-320,
+          "CameraDelayCatchUpDuration": 2.0247e-320,
+          "LeftwardSpeedMax": 9000,
+          "RightwardSpeedMax": 9000,
+          "UpwardSpeedMax": 9000,
+          "DownwardSpeedMax": 9000,
+          "OldX": 9000.000000007454,
+          "OldY": 9000.000000007454,
+          "IsCalledManually": false
+        }
+      ],
+      "animations": [
+        {
+          "name": "idle",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "timeBetweenFrames": 0.12,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\player_1_idle_1.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 95
+                      },
+                      {
+                        "x": 28,
+                        "y": 95
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\player_1_idle_2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 95
+                      },
+                      {
+                        "x": 28,
+                        "y": 95
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\player_1_idle_3.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 95
+                      },
+                      {
+                        "x": 28,
+                        "y": 95
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\player_1_idle_4.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 95
+                      },
+                      {
+                        "x": 28,
+                        "y": 95
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\player_1_idle_5.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 95
+                      },
+                      {
+                        "x": 28,
+                        "y": 95
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\player_1_idle_6.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 95
+                      },
+                      {
+                        "x": 28,
+                        "y": 95
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\player_1_idle_7.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 95
+                      },
+                      {
+                        "x": 28,
+                        "y": 95
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "run",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "timeBetweenFrames": 0.12,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\player_1_run_1.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 95
+                      },
+                      {
+                        "x": 28,
+                        "y": 95
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\player_1_run_2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 95
+                      },
+                      {
+                        "x": 28,
+                        "y": 95
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\player_1_run_3.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 95
+                      },
+                      {
+                        "x": 28,
+                        "y": 95
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\player_1_run_4.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 95
+                      },
+                      {
+                        "x": 28,
+                        "y": 95
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\player_1_run_5.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 95
+                      },
+                      {
+                        "x": 28,
+                        "y": 95
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\player_1_run_6.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 95
+                      },
+                      {
+                        "x": 28,
+                        "y": 95
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "jump",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets\\player_1_jump.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 28,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 3
+                      },
+                      {
+                        "x": 72,
+                        "y": 95
+                      },
+                      {
+                        "x": 28,
+                        "y": 95
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetStoreId": "b44dba91245ff1ac84a7b450e078194f19321d135fd8a67cd19bc9cb3403fba5",
+      "name": "Jogar_butão",
+      "type": "PanelSpriteButton::PanelSpriteButton",
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "content": {
+        "LeftPadding": 16,
+        "RightPadding": 16,
+        "PressedLabelOffsetY": 10,
+        "BottomPadding": 32,
+        "TopPadding": 16,
+        "HoveredFadeOutDuration": 0.25
+      },
+      "childrenContent": {
+        "Hovered": {
+          "bottomMargin": 32,
+          "height": 106,
+          "leftMargin": 16,
+          "rightMargin": 16,
+          "texture": "Green Button_Hovered.png",
+          "tiled": true,
+          "topMargin": 16,
+          "width": 256
+        },
+        "Idle": {
+          "bottomMargin": 32,
+          "height": 106,
+          "leftMargin": 16,
+          "rightMargin": 16,
+          "texture": "Green Button_Idle.png",
+          "tiled": true,
+          "topMargin": 16,
+          "width": 256
+        },
+        "Label": {
+          "bold": true,
+          "italic": false,
+          "smoothed": true,
+          "underlined": false,
+          "string": "Jogar",
+          "font": "Poppins-Medium.ttf",
+          "textAlignment": "center",
+          "characterSize": 50,
+          "color": {
+            "b": 15,
+            "g": 20,
+            "r": 17
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": true,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Jogar",
+            "font": "Poppins-Medium.ttf",
+            "textAlignment": "center",
+            "characterSize": 50,
+            "color": "17;20;15"
+          }
+        },
+        "Pressed": {
+          "bottomMargin": 16,
+          "height": 106,
+          "leftMargin": 16,
+          "rightMargin": 16,
+          "texture": "Green Button_Pressed.png",
+          "tiled": true,
+          "topMargin": 32,
+          "width": 256
+        }
+      }
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "caixa_texto_final",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/dialogue_box.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 1775,
+                        "y": 0
+                      },
+                      {
+                        "x": 1775,
+                        "y": 345
+                      },
+                      {
+                        "x": 0,
+                        "y": 345
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "caixa_texto_final2",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/dialogue_box.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 1775,
+                        "y": 0
+                      },
+                      {
+                        "x": 1775,
+                        "y": 345
+                      },
+                      {
+                        "x": 0,
+                        "y": 345
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetStoreId": "",
+      "bold": true,
+      "italic": false,
+      "name": "aviso_saida",
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "Esc de novo para sair da fase",
+      "font": "Roboto-Regular.ttf",
+      "textAlignment": "center",
+      "characterSize": 34,
+      "color": {
+        "b": 90,
+        "g": 196,
+        "r": 240
+      },
+      "content": {
+        "bold": true,
+        "isOutlineEnabled": true,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "20;20;20",
+        "outlineThickness": 3,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 0,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 0,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "Esc de novo para sair da fase",
+        "font": "Roboto-Regular.ttf",
+        "textAlignment": "center",
+        "verticalTextAlignment": "top",
+        "characterSize": 34,
+        "color": "240;196;90"
+      }
+    }
+  ],
+  "objectsFolderStructure": {
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "objectName": "caixa_informações_1"
+      },
+      {
+        "objectName": "dialogo_box"
+      },
+      {
+        "objectName": "ForestBackground"
+      },
+      {
+        "objectName": "balao_texto"
+      },
+      {
+        "objectName": "player"
+      },
+      {
+        "objectName": "Jogar_butão"
+      },
+      {
+        "objectName": "caixa_texto_final"
+      },
+      {
+        "objectName": "caixa_texto_final2"
+      }
+    ]
+  },
+  "objectsGroups": [],
+  "variables": [
+    {
+      "folded": true,
+      "name": "teresina_concluida",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "folded": true,
+      "name": "oeiras_concluida",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "folded": true,
+      "name": "parnaiba_concluida",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "folded": true,
+      "name": "camporMaior_concluida",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "folded": true,
+      "name": "srn_concluida",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "folded": true,
+      "name": "cidade_atual",
+      "type": "string",
+      "value": "Campo Maior"
+    },
+    {
+      "folded": true,
+      "name": "tempo_informações_na_tela",
+      "type": "number",
+      "value": 15
+    }
+  ],
+  "layouts": [
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/tela-inicial"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/abertura"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/final"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/fase_plataforma_teresina"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/fase_plataforma_parnaiba"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/fase_plataforma_oeiras"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/fase_plataforma_campo_maior"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/fase_plataforma_so-raimundo-nonato"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/tela-de-configurao"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/tela-de-instruo"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/quiz_game"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/minigame_clickpoint_teresina"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/tela_mapa_selecao_cidade"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/minigame_escavacao"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/aquatico"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/pre_select_fase_teresina"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/pre_select_fase_campo_maior"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/pre_select_fase_oeiras"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/pre_select_fase_parnaiba"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/pre_select_fase_srn"
+    }
+  ],
+  "externalEvents": [
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/gerar_pergunta"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/validar_resposta"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/plataforma_animacao_player"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/plataforma_controles_e_transicoes"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/plataforma_camera_e_cenario"
+    }
+  ],
+  "eventsFunctionsExtensions": [
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/behaviorremapper"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/autotyping"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/spritetoggleswitch"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/advancedjump"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/dynamicwater"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/arraytools"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/ellipsemovement"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/smoothcamera"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/platformercharacteranimator"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/panelspritebutton"
+    }
+  ],
+  "externalLayouts": [],
+  "externalSourceFiles": []
+}
