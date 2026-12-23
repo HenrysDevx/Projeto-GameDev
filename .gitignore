@@ -10,3 +10,6 @@ agentdb.rvf.idmap.json
 # Cache do Python das ferramentas
 __pycache__/
 *.pyc
+
+# Projeto unificado, gerado por tools/juntar_projeto.py
+game.json
