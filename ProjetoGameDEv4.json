@@ -2081,7 +2081,7 @@
         "userAdded": true
       },
       {
-        "file": "assets/sons/caiu.wav",
+        "file": "assets/sons/caiu.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "assets\\sons\\caiu.wav",
@@ -2091,7 +2091,7 @@
         "userAdded": true
       },
       {
-        "file": "assets/sons/checkpoint.wav",
+        "file": "assets/sons/checkpoint.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "assets\\sons\\checkpoint.wav",
@@ -2101,7 +2101,7 @@
         "userAdded": true
       },
       {
-        "file": "assets/sons/level_concluido.wav",
+        "file": "assets/sons/level_concluido.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "assets\\sons\\level_concluido.wav",
@@ -2111,7 +2111,7 @@
         "userAdded": true
       },
       {
-        "file": "assets/sons/coletar_caixa.wav",
+        "file": "assets/sons/coletar_caixa.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "assets\\sons\\coletar_caixa.wav",
@@ -2121,7 +2121,7 @@
         "userAdded": true
       },
       {
-        "file": "assets/sons/click.wav",
+        "file": "assets/sons/click.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "assets\\sons\\click.wav",
@@ -2131,7 +2131,7 @@
         "userAdded": true
       },
       {
-        "file": "assets/sons/level_concluido_2.wav",
+        "file": "assets/sons/level_concluido_2.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "assets\\sons\\level_concluido_2.wav",
@@ -2161,7 +2161,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/sons/acertou.wav",
+        "file": "assets/sons/acertou.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "assets\\sons\\acertou.wav",
@@ -2171,7 +2171,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/sons/caiu.wav",
+        "file": "assets/sons/caiu.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "assets\\sons\\erro.wav",
